@@ -1,8 +1,6 @@
 **[[Home]]**
 
 **How to create**
-* [[Creating ROS Plugins for Gazebo]]
-* [[Gazebo and Gazebo ROS Installation]]
 * [[Gazebo Topic Naming Conventions]]
 * [[ROS Interface Plugin]]
 
