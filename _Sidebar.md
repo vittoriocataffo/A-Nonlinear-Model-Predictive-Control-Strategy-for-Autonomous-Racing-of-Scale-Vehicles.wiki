@@ -12,7 +12,6 @@
 * [[Package Versioning]]
 * [[Software Specifications]]
 * [[Specifying constants and default values]]
-* [[Working With Meshes in Gazebo]]
 
 **More information**
 * [[Publications]]
